@@ -184,7 +184,7 @@ export function SimulationBriefing({
             </button>
 
             <p className="text-[11px] leading-relaxed text-slate-warm border-t border-espresso/10 pt-3">
-              Engine mode: <span className="font-semibold text-espresso">{engineModeLabel}</span>. No live API keys are exposed in the browser.
+              Engine mode: <span className="font-semibold text-espresso">{engineModeLabel}</span>. Teammate interactions are scripted and contextual.
             </p>
           </aside>
         </div>
